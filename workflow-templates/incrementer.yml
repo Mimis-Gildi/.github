@@ -9,17 +9,41 @@ on:
       - 'renovate/**'
       - 'dependabot/**'
   create:
-    branches:
-      - '[0-9]+-**'
   pull_request:
     types:
       - opened
+      - synchronize
       - reopened
   workflow_dispatch:
+    inputs:
+      increment:
+        required: false
+        type: choice
+        options:
+          - skip
+          - patch
+          - minor
+          - major
+          - fail
+        default: patch
+        description: 'Force increment type. Default is patch.'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: incrementer-${{ github.head_ref || github.ref }}
+  cancel-in-progress: false
 
 jobs:
   increment:
+    if: >-
+      ${{ !startsWith(github.head_ref, 'renovate/')
+       && !startsWith(github.head_ref, 'dependabot/')
+       && !startsWith(github.head_ref, 'releases/')
+       && github.head_ref != 'release' }}
     uses: Mimis-Gildi/fluffle/.github/workflows/incrementer.yml@main
+    with:
+      force-action: ${{ inputs.increment }}
     secrets: inherit
-    permissions:
-      contents: write
