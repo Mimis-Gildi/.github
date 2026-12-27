@@ -1,0 +1,34 @@
+{
+  $schema: 'https://docs.renovatebot.com/renovate-schema.json',
+  automerge: false,
+  extends: [
+    'config:recommended',
+  ],
+  timezone: 'America/New_York',
+  assignees: [
+    'rdd13r',
+  ],
+  labels: [
+    'dependencies',
+    'renovate',
+  ],
+  packageRules: [
+    {
+      description: 'Bundler / Jekyll Updates (monthly)',
+      matchManagers: [
+        'bundler',
+      ],
+      groupName: 'Bundler Updates',
+      schedule: [
+        'monthly',
+      ],
+    },
+    {
+      description: 'Ruby is locked to the runner canary RUBY_VERSION; never update',
+      matchDepNames: [
+        'ruby',
+      ],
+      enabled: false,
+    },
+  ],
+}
