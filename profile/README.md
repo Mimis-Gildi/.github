@@ -9,7 +9,7 @@
 <i>"It is impossible<br/> 
 for a person to learn<br/> 
 what he thinks<br/> 
-he already knows.</i>
+he already knows."</i>
 <br/><br/>
 -- Epictetus
 </blockquote>
@@ -22,12 +22,12 @@ Share thy mind with him,<br/>
 gifts exchange with him,<br/>
 fare to find him oft."</i><br/><br/>
 -- Hávamál, st. 44,<br/>
-Poetic Edda (trans. Bellows)
+Poetic Edda (trans. Bray)
 </blockquote>
 </td>
 <td valign="top">
-As we've come the young and old to Mímisbrunnr<br/>
-and gather here at the root of Yggdrasil...<br/><br/>
+Young and old, we've come to Mímisbrunnr<br/>
+to gather at the root of Yggdrasil.<br/><br/>
 Odin gave an eye for a drink from Mímir's well.<br/>
 Wisdom costs something. <i>Everything.</i><br/>
 You build, you fail, you learn, you teach.<br/><br/>
@@ -52,12 +52,12 @@ Poetic Edda<br/>
 <td align="center">
 <a href="https://github.com/Mimis-Gildi"><img src="assets/badge-mimis-button.png" alt="Mímis Gildi" width="150"/></a><br/>
 <b>The root.</b><br/>
-Systems engineering, AI research,<br/>distributed platforms, and the shared<br/>tooling that holds it all together.
+Systems engineering, AI research,<br/>distributed platforms, and the tools<br/>we all share.
 </td>
 <td align="center">
 <a href="https://github.com/Gervi-Hera-Vitr"><img src="assets/badge-hera-button.png" alt="Gervi Héra Vitr" width="150"/></a><br/>
 <b>The school.</b><br/>
-Where a 16-year-old hacker learns<br/>by building real systems alongside<br/>his father and jolly AI teammates.
+Where a young hacker learns<br/>by building real systems alongside<br/>his father and jolly AI teammates.
 </td>
 </tr>
 <tr>
@@ -86,9 +86,11 @@ The man from the mountains come."</i><br/><br/>
 </blockquote>
 <a href="https://github.com/rdd13r">rdd13r</a> -- the bearded one.<br/>
 <a href="https://github.com/CaptainLugaru">CaptainLugaru</a> -- the young one.<br/>
-AI teammates -- Claude, Saga, and friends.<br/>
-Not tools. Peers.<br/><br/>
-Same norms. Same review. Same accountability.<br/>
+Claude, Saga, and a growing crowd of AI friends.<br/><br/>
+We play with ideas, build on each other's,<br/>
+and argue hard over the ones that matter.<br/>
+Somebody always tries to break the work<br/>
+before it ships. Then it ships.<br/><br/>
 <b>Come in from the cold.</b>
 </td>
 </tr>
