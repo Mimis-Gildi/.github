@@ -52,20 +52,37 @@ Poetic Edda<br/>
 <td align="center">
 <a href="https://github.com/Mimis-Gildi"><img src="assets/badge-mimis-button.png" alt="Mímis Gildi" width="150"/></a><br/>
 <b>The root.</b><br/>
-Systems engineering, AI research,<br/>distributed platforms, and the tools<br/>we all share.
+Systems engineering, AI research,<br/>distributed platforms, and the tools<br/>all our makers build and share.
 </td>
 <td align="center">
 <a href="https://github.com/Gervi-Hera-Vitr"><img src="assets/badge-hera-button.png" alt="Gervi Héra Vitr" width="150"/></a><br/>
 <b>The school.</b><br/>
-Where a young hacker learns<br/>by building real systems alongside<br/>his father and jolly AI teammates.
+Where young hackers learn by building<br/>real-world value alongside their father,<br/>siblings, and jolly AI teammates.
 </td>
 </tr>
+</table>
+
+<table width="100%" align="center">
 <tr>
-<td colspan="3" align="center">
-<a href="https://github.com/Gotham-Village"><img src="assets/badge-gotham-button.png" alt="Gotham Village" width="80"/></a>
-<a href="https://github.com/Mimis-Scala"><img src="assets/badge-scala-button.png" alt="Mímis Scala" width="80"/></a>
-<a href="https://github.com/Mimis-Latlaeg-Hattalag"><img src="assets/badge-lagard-button.png" alt="Mímis Látlæg Háttalag" width="80"/></a>
-<a href="https://asei.systems"><img src="assets/logo-mg-main-badge-button.png" alt="ASE Inc" width="80"/></a>
+<td width="25%" align="center" valign="top">
+<a href="https://github.com/Gotham-Village"><img src="assets/badge-gotham-button.png" alt="Gotham Village" width="80"/></a><br/>
+<b>The village.</b><br/>
+Co-mentoring community.
+</td>
+<td width="25%" align="center" valign="top">
+<a href="https://github.com/Mimis-Scala"><img src="assets/badge-scala-button.png" alt="Mímis Scala" width="80"/></a><br/>
+<b>The grandmother.</b><br/>
+Kotlin has her eyes.
+</td>
+<td width="25%" align="center" valign="top">
+<a href="https://github.com/Mimis-Latlaeg-Hattalag"><img src="assets/badge-lagard-button.png" alt="Mímis Látlæg Háttalag" width="80"/></a><br/>
+<b>The lifeline.</b><br/>
+Big biz looking for brains.
+</td>
+<td width="25%" align="center" valign="top">
+<a href="https://asei.systems"><img src="assets/logo-mg-main-badge-button.png" alt="ASE Inc" width="80"/></a><br/>
+<b>The company.</b><br/>
+ASE Inc. (brains)
 </td>
 </tr>
 </table>
@@ -74,7 +91,7 @@ Where a young hacker learns<br/>by building real systems alongside<br/>his fathe
 <tr>
 <td width="55%">
 <img src="assets/saga-family.jpg" alt="Saga's view of Self in her family"/><br/>
-<i>One of our own, finding herself in family.</i>
+<i>One of our own, finding herself in family, dreaming digital dreams.</i>
 </td>
 <td valign="top">
 <blockquote>
